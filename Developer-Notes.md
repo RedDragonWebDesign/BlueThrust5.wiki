@@ -15,3 +15,11 @@ The code in this project is workable. I was able to patch in the things my clien
 - Was designed for PHP 5. Huge number of notices and warnings when running on PHP 7.4
 - Does not follow MVC ([Model View Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)). MVC is the excellent practice of separating SQL, HTML, and PHP into different files.
 - Many skins, but the skins are not mobile friendly.
+
+## Menu Section Numbers
+
+![](screenshots/menu-section-numbers.png)
+
+## Rank Numbers
+
+![](screenshots/rank-numbers.png)
