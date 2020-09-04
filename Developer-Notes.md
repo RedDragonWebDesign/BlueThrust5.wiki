@@ -1,4 +1,4 @@
-If you are interesting in contributing to the code, here are some notes.
+If you are interesting in adding to or editing the BlueThrust5 code, here are some notes.
 
 ## Tips
 
