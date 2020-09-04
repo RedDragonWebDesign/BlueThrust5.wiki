@@ -6,7 +6,7 @@ If you are interesting in contributing to the code, here are some notes.
 
 ## Style guidelines
 
-- Whenever you add or edit a function, please add variable types. Bad: `function setDebugMode($value)`. Good: `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
+- Whenever you add or edit a function, please add variable types. Instead of `function setDebugMode($value)`, please do `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
 
 ## State of the code
 
