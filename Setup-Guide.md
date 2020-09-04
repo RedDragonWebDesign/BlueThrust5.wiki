@@ -16,4 +16,4 @@ These scripts require PHP and an SQL database to run. Luckily, there are many we
 
 ## Need Help?
 
-Setup can be complicated. You can hire me to set up and manage your website for you if you'd like. https://www.RedDragonWebDesign.com/
+Setup can be complicated. You can hire me to set up and manage your website for you if you'd like. https://www.RedDragonWebDesign.com/contact/
