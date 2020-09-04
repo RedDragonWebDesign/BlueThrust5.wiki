@@ -4,9 +4,10 @@ If you are interesting in contributing to the code, here are some notes.
 
 - You can turn on Debug Mode in My Account -> Administrator Options -> Website Settings -> Debug Mode. Debug mode on will do PHP `error_reporting(E_ALL)`
 
-## Style guidelines
+## Guidelines
 
 - Whenever you add or edit a function, please add variable types. Instead of `function setDebugMode($value)`, please do `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
+- Try not to change the database schema. Changes to the database schema risk breaking backwards compatibility, and may require changing installer code.
 
 ## State of the code
 
@@ -61,7 +62,7 @@ The code in this project is workable. I was able to patch in the things my clien
 - eventpositions
 - events
 - events_members
-- failban
+- failban - This is a throttle for the pin # required in Add Console Option, Edit Console Option, and Edit Theme. It is not a throttle for regular login.
 - forgotpass
 - forum_attachments
 - forum_board
