@@ -1,9 +1,17 @@
 If you are interesting in contributing to the code, here are some notes.
 
-# Tips
+## Tips
 
 - You can turn on Debug Mode in My Account -> Administrator Options -> Website Settings -> Debug Mode. Debug mode on will do PHP `error_reporting(E_ALL)`
 
-# Suggested Style
+## Style guidelines
 
-- Whenever you make or modify a function, please add variable types. Example: Change `function setDebugMode($value)` to `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
+- Whenever you add or edit a function, please add variable types. Bad: `function setDebugMode($value)`. Good: `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
+
+## State of the code
+
+The code in this project is workable. I was able to patch in the things my client wanted. But there are several areas that need modernization:
+
+- Was designed for PHP 5. Huge number of notices and warnings when running on PHP 7.4
+- Does not follow MVC ([Model View Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)). MVC is the excellent practice of separating SQL, HTML, and PHP into different files.
+- Many skins, but the skins are not mobile friendly.
