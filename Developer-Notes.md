@@ -29,9 +29,14 @@ Everyone is encouraged to run these scripts on the newest version of PHP that th
 
 ## State of the code
 
-The code in this project is workable. I was able to patch in the things my client wanted. But there are several areas that need modernization:
+The code in this project is workable. I was able to patch in the things my client wanted. Some good things:
+
+- These scripts score well on speed tests. 85ish on Google PageSpeed Insights.
+
+But there are several areas that need modernization:
 
 - Was designed for PHP 5. Huge number of notices and warnings when running on PHP 7.4
 - Does not follow MVC ([Model View Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)). MVC is the excellent practice of separating SQL, HTML, and PHP into different files.
 - Many skins, but the skins are not mobile friendly.
 - Database calls tend to use a `$mysqli` class. We should look into moving towards PDO.
+- Uses a lot of SQL queries. Typically over 100 per page.
