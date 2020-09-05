@@ -4,6 +4,8 @@ These scripts require PHP and an SQL database to run. Luckily, there are many we
 
 ## Steps
 
+### Clean Install
+
 1) Buy web hosting. I recommend shared or VPS hosting from [DreamHost.com](https://www.dreamhost.com/hosting/). Make sure to click on "Monthly" to see monthly prices.
 2) Buy domain name. I recommend [NameSilo](https://www.namesilo.com/).
 3) Figure out your hosting company's "name servers". Log into your domain name company (called a registrar), edit your domain, and set your name servers. Example: ns1.dreamhost.com, ns2.dreamhost.com, ns3.dreamhost.com
@@ -16,6 +18,10 @@ These scripts require PHP and an SQL database to run. Luckily, there are many we
 10) If you are given an SQL host name, or a chance to create an SQL host name, create one and write it down.
 11) Navigate to your website. The installer will show. Enter your SQL database information. For host, put "localhost". If localhost doesn't work, then use the host name from step 7.
 12) Finish the installer. You should be all set!
+
+### Upgrade
+
+[TODO]
 
 ## Need Help?
 
