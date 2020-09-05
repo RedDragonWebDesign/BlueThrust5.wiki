@@ -8,7 +8,7 @@ If you are interesting in adding to or editing the BlueThrust5 code, here are so
 
 - Whenever you add or edit a function, please add variable types. Instead of `function setDebugMode($value)`, please do `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
 - Try not to change the database schema. Changes to the database schema risk breaking backwards compatibility, and may require changing installer code.
-- Try not to change themes. Modifying a theme requires changing all 29 of them.
+- Try not to change themes. Modifying a theme requires changing [all 29 of them](https://github.com/RedDragonWebDesign/BlueThrust5-Themes).
 
 ## State of the code
 
