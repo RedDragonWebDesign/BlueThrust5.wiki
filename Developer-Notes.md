@@ -11,6 +11,11 @@ If you are interesting in adding to or editing the BlueThrust5 code, here are so
 - Try not to change themes. Modifying a theme requires changing [all 29 of them](https://github.com/RedDragonWebDesign/BlueThrust5-Themes).
 - If you write an SQL query, don't forget to include `$dbprefix`. Instead of `"SELECT member_id FROM members WHERE loggedin = '1' AND rank_id != '1' AND disabled != '1'"`, need to write `"SELECT member_id FROM ".$dbprefix."members WHERE loggedin = '1' AND rank_id != '1' AND disabled != '1'"`
 
+## Architecture
+
+- Lots of JQuery modal windows.
+- Each database table has a class, that extends `Basic`. `Basic` provides both SQL functions and form validation functions. `BasicOrder` and `BasicSort` may be used as an in-between class.
+
 ## State of the code
 
 The code in this project is workable. I was able to patch in the things my client wanted. But there are several areas that need modernization:
