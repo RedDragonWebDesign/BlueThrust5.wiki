@@ -1,6 +1,8 @@
 ## System Requirements
 
-These scripts require PHP and an SQL database to run. Luckily, there are many web hosting companies that offer this cheaply.
+These scripts require PHP 7.0 or greater, and an SQL database to run. Luckily, there are many web hosting companies that offer this cheaply.
+
+We no longer support PHP 5. If you try to run these scripts on a PHP 5 server, they will throw an error.
 
 ## Steps
 
