@@ -10,6 +10,8 @@ If you are interesting in adding to or editing the BlueThrust5 code, here are so
 - Try not to change the database schema. Changes to the database schema risk breaking backwards compatibility, and may require changing installer code.
 - Try not to change themes. Modifying a theme requires changing [all 29 of them](https://github.com/RedDragonWebDesign/BlueThrust5-Themes).
 - If you write an SQL query, don't forget to include `$dbprefix`. Instead of `"SELECT member_id FROM members WHERE loggedin = '1' AND rank_id != '1' AND disabled != '1'"`, need to write `"SELECT member_id FROM ".$dbprefix."members WHERE loggedin = '1' AND rank_id != '1' AND disabled != '1'"`
+- Don't use `?>`, and delete it when you find it, unless it's necessary. Prevents hard to debug whitespace errors.
+- Prefer `require_once()` over `include()` and `require()`. Prevents hard to debug double include errors.
 
 ## Architecture
 
