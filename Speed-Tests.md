@@ -1,0 +1,10 @@
+This is a log of website speed test results.
+
+## Google PageSpeed Insights
+
+https://developers.google.com/speed/pagespeed/insights/
+
+### v4
+v4 - 2020-09-04 - 70 - 2.4s TTI
+
+![](https://github.com/RedDragonWebDesign/BlueThrust5/raw/master/screenshots/speed-test-v4.png)
