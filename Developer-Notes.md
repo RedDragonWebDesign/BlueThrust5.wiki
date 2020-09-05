@@ -30,6 +30,11 @@ The code in this project is workable. I was able to patch in the things my clien
 - Many skins, but the skins are not mobile friendly.
 - Database functions tend to use a `$mysqli` class. We should probably move toward PDO.
 
+## Variables & Constants
+
+- $MAIN_ROOT - Folder that contains the website. For example, `/BlueThrust5/`
+- $dbprefix - SQL table prefix, if used.
+
 ## Menu Section Numbers
 
 ![](https://github.com/RedDragonWebDesign/BlueThrust5/raw/master/screenshots/menu-section-numbers.png)
