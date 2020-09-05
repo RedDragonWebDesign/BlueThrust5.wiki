@@ -1,5 +1,12 @@
 If you are interesting in adding to or editing the BlueThrust5 code, here are some notes.
 
+## PHP Version
+
+Our current minimum PHP version is PHP 7.0. Currently we are including the following 2 features, that are only supported by PHP 7, which is why I made the change.
+
+- Null Coalescing Operator `??`
+- Function Arguments
+
 ## Tips
 
 - You can turn on Debug Mode in My Account -> Administrator Options -> Website Settings -> Debug Mode. Debug mode on will do PHP `error_reporting(E_ALL)`
