@@ -8,5 +8,7 @@ Consider switching to CDN's for JavaScript dependencies. Makes upgrading in the 
 
 ## PHP
 
-- PHPMailer 5.2.8 (latest version [6.1.7](https://github.com/PHPMailer/PHPMailer/tags))
-- lib_autolink
+- PHPMailer 5.2.8 (latest version [6.1.7](https://github.com/PHPMailer/PHPMailer))
+    - The classic email sending library for PHP
+- lib_autolink (latest version [1.7](https://github.com/iamcal/lib_autolink))
+    - PHP HTML link formatting library. Find URLs in HTML that are not already links, and make them into links.
