@@ -1,3 +1,0 @@
-- $MAIN_ROOT - Folder that contains the website. For example, `/BlueThrust5/`
-- $dbprefix - SQL table prefix, if used.
-- [many others]
