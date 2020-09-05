@@ -7,7 +7,7 @@ Our current minimum PHP version is PHP 7.0. Currently we are including the follo
 - Null Coalescing Operator `??`
 - Function Arguments
 
-Everyone is encouraged to run these scripts on the newest version of PHP that their server supports. The speed improvements between PHP improvements are significant. And also each version of PHP supports new and better features, which makes it easier to code.
+Everyone is encouraged to run these scripts on the newest version of PHP that their server supports. Each PHP version significantly increases speed. And also each version of PHP supports new and better code syntax, which makes it easier to code.
 
 ## Tips
 
