@@ -1,0 +1,7 @@
+- Administrators can't be seen because their rankcategory_id = 3, and that rankcategory_id doesn't exist. To make an administrator visible, make a category for them and put them in it.
+- rank_id is both rank and permissions.
+- color - not used. rankcategory table has the colors.
+- hiderank - hides the rank on the ranks page only, members with that rank still show up in other places
+- autodisable - not DSL (days since login) related. Rather, it's a different feature. It'll disable you for failure to get promoted within X autodisable days.
+
+![](https://github.com/RedDragonWebDesign/BlueThrust5/raw/master/screenshots/rank-numbers.png)
