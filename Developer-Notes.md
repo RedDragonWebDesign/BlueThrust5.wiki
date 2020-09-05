@@ -9,6 +9,7 @@ If you are interesting in adding to or editing the BlueThrust5 code, here are so
 - Whenever you add or edit a function, please add variable types. Instead of `function setDebugMode($value)`, please do `function setDebugMode(bool $value): void`. This helps with tooltips and with bug catching.
 - Try not to change the database schema. Changes to the database schema risk breaking backwards compatibility, and may require changing installer code.
 - Try not to change themes. Modifying a theme requires changing [all 29 of them](https://github.com/RedDragonWebDesign/BlueThrust5-Themes).
+- If you write an SQL query, don't forget to include `$dbprefix`. Instead of `"SELECT member_id FROM members WHERE loggedin = '1' AND rank_id != '1' AND disabled != '1'"`, need to write `"SELECT member_id FROM ".$dbprefix."members WHERE loggedin = '1' AND rank_id != '1' AND disabled != '1'"`
 
 ## State of the code
 
@@ -17,6 +18,7 @@ The code in this project is workable. I was able to patch in the things my clien
 - Was designed for PHP 5. Huge number of notices and warnings when running on PHP 7.4
 - Does not follow MVC ([Model View Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)). MVC is the excellent practice of separating SQL, HTML, and PHP into different files.
 - Many skins, but the skins are not mobile friendly.
+- Database functions tend to use a $mysqli class. We should probably move toward PDO.
 
 ## Menu Section Numbers
 
