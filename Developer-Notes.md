@@ -16,6 +16,11 @@ If you are interesting in adding to or editing the BlueThrust5 code, here are so
 - Lots of JQuery modal windows.
 - Each database table has a class, that extends `Basic`. `Basic` provides both SQL functions and form validation functions. `BasicOrder` and `BasicSort` may be used as an in-between class.
 
+## Dependencies
+
+- JQuery
+- maybe some others
+
 ## State of the code
 
 The code in this project is workable. I was able to patch in the things my client wanted. But there are several areas that need modernization:
