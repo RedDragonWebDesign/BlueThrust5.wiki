@@ -10,7 +10,7 @@ index.php
         |---include/phpmailer/PHPMailerAutoload.php
     |---plugins/mods.php
 |---themes/$THEME/_header.php
-    |---
+    |---[TODO]
 |---[PAGE LOGIC]
 |---[PAGE HTML]
 |---themes/$THEME/_footer.php
