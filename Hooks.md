@@ -1,6 +1,6 @@
 Hooks are used to get a function to run at a certain spot in the code.
 
-I think hooks are mainly used by plugins/mods. Else why not just inline the code?
+Hooks are mainly used by _**plugins and themes**_. For functions used in core, just inline those.
 
 Code for these is in `classes/bthooks.php`
 
