@@ -18,19 +18,21 @@
 - profile.php?mID=
 - signup.php
 - login.php
-
-## Public & Hidden
 - license.php
 
-## My Account
+## Auth
 Need to be logged in to access these. Else you get a permissions error.
 - members/index.php
 - members/signout.php
 - members/console.php?cID=
     - [TODO]
 
-## AJAX
+## AJAX Public
 - polls/vote.php
-- members/include/news/include/postshoutbox.php
 - members/include/news/include/reloadshoutbox.php
+- [TODO]
+
+## AJAX Auth
+- members/include/news/include/postshoutbox.php
+- members/include/forum/include/rankaccesscache.php
 - [TODO]
