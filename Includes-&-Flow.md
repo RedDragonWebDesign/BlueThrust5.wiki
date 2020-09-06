@@ -10,11 +10,13 @@ index.php
         |---include/phpmailer/PHPMailerAutoload.php
     |---plugins/mods.php
 |---themes/$THEME/_header.php
-    |---[TODO]
+    |---themes/include_header.php
+    |---themes/$THEME/$THEMEmenu.php
+    |---include/clocks.php
 |---[PAGE LOGIC]
 |---[PAGE HTML]
 |---themes/$THEME/_footer.php
-    |---[TODO]
+    |---themes/sql-profiler.php
 ````
 
 ## Files
