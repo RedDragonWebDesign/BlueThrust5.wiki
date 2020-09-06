@@ -1,6 +1,7 @@
 ## Functions
 
-- `Basic->get_info_filtered()` - sanitizes HTML, similar to `htmlspecialchars()`
+- `Basic->get_info_filtered()` - Sanitizes HTML. Similar to `htmlspecialchars()`
+- `$mysqli->query()` - The preferred way of querying the database if you are not using a class.
 
 ## Constants
 
