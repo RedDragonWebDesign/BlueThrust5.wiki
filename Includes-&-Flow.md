@@ -14,6 +14,7 @@ index.php
 |---[PAGE LOGIC]
 |---[PAGE HTML]
 |---themes/$THEME/_footer.php
+    |---[TODO]
 ````
 
 ## Files
