@@ -56,13 +56,13 @@
 - memberapps
 - members
 - membersonlypage
-- menuitem_customblock
+- menuitem_customblock - menuitem_* tables store the custom info (including URL) for that category of public link
 - menuitem_custompage
 - menuitem_image
 - menuitem_link
 - menuitem_shoutbox
 - menu_category
-- menu_item
+- menu_item - public menu items
 - news
 - notifications
 - plugins
