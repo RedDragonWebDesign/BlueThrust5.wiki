@@ -30,6 +30,6 @@ Need to be logged in to access these. Else you get a permissions error.
     - [TODO]
 
 ## AJAX
-- polls/vote.php + JS variables
+- polls/vote.php
 - members/include/news/include/reloadshoutbox.php
 - [TODO]
