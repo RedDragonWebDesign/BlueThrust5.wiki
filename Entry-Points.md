@@ -31,5 +31,6 @@ Need to be logged in to access these. Else you get a permissions error.
 
 ## AJAX
 - polls/vote.php
+- members/include/news/include/postshoutbox.php
 - members/include/news/include/reloadshoutbox.php
 - [TODO]
