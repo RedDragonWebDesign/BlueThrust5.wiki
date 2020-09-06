@@ -11,7 +11,7 @@
 - diplomacy/request.php
 - custompage.php?pID=
 - forum/index.php
-    [TODO]
+    - [TODO]
 - top-players/recruiters.php
 - top-players/game.php?gID=
 - polls/view.php?pID=
@@ -27,8 +27,8 @@ Need to be logged in to access these. Else you get a permissions error.
 - members/index.php
 - members/signout.php
 - members/console.php?cID=
-    [TODO]
+    - [TODO]
 
 ## AJAX
 - polls/vote.php + JS variables
-[TODO]
+- [TODO]
