@@ -6,7 +6,7 @@
 - app_values
 - clocks
 - comments
-- console
+- console - console (My Account) menu items
 - consolecategory
 - console_members
 - customform
