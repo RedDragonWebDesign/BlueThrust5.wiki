@@ -1,4 +1,4 @@
-This is a log of website speed test results.
+This is a log of website speed test results. These scripts do pretty well in speed tests.
 
 ## Google PageSpeed Insights
 
