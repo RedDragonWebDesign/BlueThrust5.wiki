@@ -7,14 +7,12 @@ Code for these is in `classes/bthooks.php`
 ## btHooks::addHook
 
 ````
-<?php
 public function addHook($hookName, $function, $args = "") { }
 ````
 
 ## btHooks::run
 
 ````
-<?php
 public function run($hookName) { }
 ````
 
