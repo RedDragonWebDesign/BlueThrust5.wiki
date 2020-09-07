@@ -3,6 +3,7 @@ These all need upgrading.
 ## Front End (JavaScript, CSS, Fonts)
 
 - JQuery 1.8.3 (latest version 3.5.1)
+    - TinyMCE - WYSIWYG editor
 - Google Fonts - linked directly, should be all good
 
 Consider switching to CDN's for JavaScript dependencies. Makes upgrading in the future as easy as changing 1 line of code.
