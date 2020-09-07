@@ -26,6 +26,7 @@ Everyone is encouraged to run these scripts on the newest version of PHP that th
 
 - Lots of JQuery modal windows.
 - Each database table has a class, that extends `Basic`. `Basic` provides both SQL functions and form validation functions. `BasicOrder` and `BasicSort` may be used as an in-between class.
+- Looks like he wrote his own CAPTCHA system from scratch. Code located at `images/captcha.php`
 
 ## State of the code
 
