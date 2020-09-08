@@ -1,22 +1,22 @@
 ## Current System
 
 - classes - All classes are stored here. Major classes include: `bttheme`, `form`, `basic` (parent class for all SQL classes), and one class per major database table
-- diplomacy - public menu items, tiny folder
+- _diplomacy_ - public menu items, tiny folder
 - downloads - User uploads from My Account and from forum posts go here.
-- events - public menu items, tiny folder
+- _events_ - public menu items, tiny folder
 - forum - large folder
 - images
 - include
 - installer - For installing and for upgrading. Should be deleted after use.
 - js
 - members - My Account menu items, massive folder
-- news - public menu items, tiny folder
+- _news_ - public menu items, tiny folder
 - plugins
-- polls - public menu items, tiny folder
-- squads - public menu items, tiny folder
+- _polls_ - public menu items, tiny folder
+- _squads_ - public menu items, tiny folder
 - themes
-- top-players - public menu items, tiny folder
-- tournaments - public menu items, tiny folder
+- _top-players_ - public menu items, tiny folder
+- _tournaments_ - public menu items, tiny folder
 
 ## Reorganization Idea
 
