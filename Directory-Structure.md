@@ -1,6 +1,6 @@
 ## Current System
 
-- classes - All classes are stored here. Major classes include: bttheme, form, basic (parent class for all SQL classes), and one class per major database table
+- classes - All classes are stored here. Major classes include: `bttheme`, `form`, `basic` (parent class for all SQL classes), and one class per major database table
 - diplomacy - public menu items, tiny folder
 - downloads - User uploads from My Account and from forum posts go here.
 - events - public menu items, tiny folder
