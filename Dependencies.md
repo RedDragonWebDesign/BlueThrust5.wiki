@@ -5,8 +5,12 @@ These all need upgrading.
 - JQuery 1.8.3 (latest version 3.5.1)
     - TinyMCE - WYSIWYG editor
     - miniColors
-- JQuery UI 
+- JQuery UI 1.8.17 (latest version 1.12.1)
 - Google Fonts - linked directly, should be all good
+
+Attempt to upgrade JQuery did not go well. The modal background colors went from black to white.
+
+There are JQuery andJQuery UI files floating around in 3 different places: `js/`, `installer/js/`, and `themes/$THEME/js/`
 
 ## Back End (PHP)
 
