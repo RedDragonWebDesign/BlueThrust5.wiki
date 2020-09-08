@@ -10,7 +10,7 @@ These all need upgrading.
 
 Attempt to upgrade JQuery did not go well. The modal background colors went from black to white.
 
-There are JQuery andJQuery UI files floating around in 3 different places: `js/`, `installer/js/`, and `themes/$THEME/js/`
+There are JQuery and JQuery UI files floating around in 3 different places: `js/`, `installer/js/`, and `themes/$THEME/js/`
 
 ## Back End (PHP)
 
