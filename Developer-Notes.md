@@ -41,3 +41,7 @@ But there are several areas that need modernization:
 - Many skins, but the skins are not mobile friendly.
 - Database calls tend to use a `$mysqli` class. We should look into moving towards PDO.
 - Uses a lot of SQL queries. Typically over 100 per page.
+
+## More Developer Notes
+
+Take a look at this wiki / the sidebar on the right for more developer notes.
