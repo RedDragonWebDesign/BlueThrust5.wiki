@@ -3,6 +3,7 @@
 ````
 index.php
 |---_setup.php
+    |---_global_setup.php
     |---_config.php
     |---_functions.php
         |---include/lib_autolink/lib_autolink.php
@@ -22,6 +23,13 @@ index.php
 ## Files
 
 ### _setup.php
+### _global_setup.php
+
+- A file I created so that I could include certain things into both core and the installer.
+- error_reporting()
+- global variables/constants
+- minimum PHP version check
+
 ### _config.php
 
 - database variables
