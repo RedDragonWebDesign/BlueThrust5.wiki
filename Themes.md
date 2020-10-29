@@ -10,7 +10,7 @@ Drop custom themes into the `themes/` folder, then go to My Account -> Administr
 - Blue Fade
 - Blue Grid
 - Blue Nova
-- Destiny
+- Destiny - default
 - Fire & Ice
 - Ghost
 - GTA Beach
@@ -23,7 +23,7 @@ Drop custom themes into the `themes/` folder, then go to My Account -> Administr
 - Retro Colorpick
 - Ribbon Camo
 - Ribbon DBZ
-- Ribbon WoW - default
+- Ribbon WoW
 - Robo Red
 - Rocky Ice
 - Saints Row
