@@ -5,10 +5,11 @@
 
 ## Constants
 
-Try to use variables when possible.
+Constants are always global. `define()` to set, `if ( defined() )` to check.
 
 - `MAIN_ROOT` - by way of `define("MAIN_ROOT", $MAIN_ROOT);` in _setup.php
 - `BASE_DIRECTORY` - by way of `define("BASE_DIRECTORY", $BASE_DIRECTORY);` in _setup.php
+- `LOGGED_IN`
 
 ## Variables
 
