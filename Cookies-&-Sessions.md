@@ -4,6 +4,8 @@ PHP uses `$_COOKIE` to store information client side, and `$_SESSION` to store i
 
 The php.ini setting `session.use_only_cookies=On` controls whether the session ID is stored in a cookie. It is on by default. If this is turned off, it will be stored using GET and POST instead.
 
+Use `session_start()` on every page to enable sessions.
+
 ## BlueThrust Sessions
 
 BlueThrust uses the following session variables.
