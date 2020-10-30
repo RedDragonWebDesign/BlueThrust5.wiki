@@ -11,7 +11,7 @@ Constants are always global. `define()` to set, `if ( defined() )` to check.
 - `BASE_DIRECTORY` - by way of `define("BASE_DIRECTORY", $BASE_DIRECTORY);` in _setup.php
 - `LOGGED_IN`
 
-## Variables
+## Global Variables
 
 Need to use `global` keyword to access these inside a function or class.
 
@@ -19,3 +19,5 @@ Need to use `global` keyword to access these inside a function or class.
 - `$BASE_DIRECTORY` - Absolute server path that is required when using PHP functions. Example: `require_once($BASE_DIRECTORY.'members/index.php');`
 - `$dbprefix` or `$this->MySQL->get_tablePrefix()` - SQL table prefix, if used.
 - `$prevFolder` - Example: `../../`
+- `$siteDomain`
+- `$dispHTTP` - Equals `http` or `https`
