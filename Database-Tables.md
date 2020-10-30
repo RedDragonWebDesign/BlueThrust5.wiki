@@ -1,7 +1,7 @@
 101 tables total.
 
 - app_captcha
-- app_components
+- app_components - app stands for member "application", you can customize what information is requested, the pieces of the form (components) are stored here
 - app_selectvalues
 - app_values
 - clocks
