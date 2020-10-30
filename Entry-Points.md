@@ -36,3 +36,6 @@ Need to be logged in to access these. Else you get a permissions error.
 - members/include/news/include/postshoutbox.php
 - members/include/forum/include/rankaccesscache.php
 - [TODO]
+
+## Asset Generator Public
+- images/captcha.php
