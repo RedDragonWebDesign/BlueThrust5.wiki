@@ -45,6 +45,12 @@ index.php
 ### include/phpmailer/PHPMailerAutoload.php
 ### plugins/mods.php
 ### themes/$THEME/_header.php
+### themes/include_header.php
+
+- sets some global variables and constants: `$siteDomain`, `$dispHTTP`, `LOGGED_IN`, etc.
+- if "Remember Me" was checked, sets username and password cookies
+- auth - figures out if you're logged in
+
 ### [PAGE LOGIC]
 ### [PAGE HTML]
 ### themes/$THEME/_footer.php
