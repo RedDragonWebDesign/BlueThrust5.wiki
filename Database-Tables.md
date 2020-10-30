@@ -1,7 +1,12 @@
 101 tables total.
 
 - app_captcha
-- app_components
+- app_components - componenttypes are:
+    - multiselect
+    - select
+    - largeinput
+    - captcha
+    - captchaextra
 - app_selectvalues
 - app_values
 - clocks
