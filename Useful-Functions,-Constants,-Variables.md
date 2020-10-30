@@ -5,6 +5,11 @@
 
 ## Constants
 
+Try to use variables when possible.
+
+- MAIN_ROOT - by way of `define("MAIN_ROOT", $MAIN_ROOT);` in _setup.php
+- BASE_DIRECTORY - by way of `define("BASE_DIRECTORY", $BASE_DIRECTORY);` in _setup.php
+
 ## Variables
 
 - `$MAIN_ROOT` - Relative web path that is required in HTML and JS. Example: `echo '<a href="'.$MAIN_ROOT.'members/index.php">My Account</a>';`
