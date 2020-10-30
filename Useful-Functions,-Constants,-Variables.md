@@ -15,7 +15,7 @@ Constants are always global. `define()` to set, `if ( defined() )` to check.
 
 Need to use `global` keyword to access these inside a function or class.
 
-- `$MAIN_ROOT` - Relative web path that is required in HTML and JS. Example: `echo '<a href="'.$MAIN_ROOT.'members/index.php">My Account</a>';`
+- `$MAIN_ROOT` - Relative web path that is required for URL's in HTML and JS, and for setting cookie paths. Example: `echo '<a href="'.$MAIN_ROOT.'members/index.php">My Account</a>';`
 - `$BASE_DIRECTORY` - Absolute server path that is required when using PHP functions. Example: `require_once($BASE_DIRECTORY.'members/index.php');`
 - `$dbprefix` or `$this->MySQL->get_tablePrefix()` - SQL table prefix, if used.
 - `$prevFolder` - Example: `../../`
