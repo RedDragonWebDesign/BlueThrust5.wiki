@@ -2,14 +2,41 @@
 
 - `Basic->get_info_filtered()` - Sanitizes HTML. Similar to `htmlspecialchars()`
 - `$mysqli->query()` - The preferred way of querying the database if you are not using a class.
+- `$this->MySQL->get_tablePrefix()` - SQL table prefix, if used.
 
 ## Constants
 
 Constants are always global. `define()` to set, `if ( defined() )` to check.
 
-- `MAIN_ROOT` - by way of `define("MAIN_ROOT", $MAIN_ROOT);` in _setup.php
+- `ADMIN_KEY`
 - `BASE_DIRECTORY` - by way of `define("BASE_DIRECTORY", $BASE_DIRECTORY);` in _setup.php
+- `CAMPAIGN_FORM`
+- `CONVERT_WEBSITEINFO`
+- `EDIT_FOLDER`
+- `FORUMACTIVITY_MENUITEM`
+- `FULL_SITE_URL`
+- `HPIMAGE_FORM`
 - `LOGGED_IN`
+- `MAIN_ROOT` - by way of `define("MAIN_ROOT", $MAIN_ROOT);` in _setup.php
+- `MANAGEMENU_FUNCTIONS`
+- `MEMBERRANK_ID`
+- `NEWMEMBERS_MENUITEM`
+- `POSTNEWS_FORM`
+- `PREVENT_HACK`
+- `RESIZE_FORUM_IMAGES`
+- `SHOW_ACCESSCACHE`
+- `SHOW_BANLIST`
+- `SHOW_EDITPOLL`
+- `SHOW_FORUMPOST`
+- `SHOW_FORUMSEARCH`
+- `SHOW_MANAGERLIST`
+- `SHOW_POLLLIST`
+- `SHOW_PROFILE_MAIN`
+- `SHOW_SEARCHRESULTS`
+- `SHOW_SHOUTBOXLIST`
+- `SHOW_UNASSIGNEDPLAYERS`
+- `SOCIALMEDIA_FORM`
+- `THEME`
 
 ## Global Variables
 
@@ -42,7 +69,7 @@ Here's some others. I created this list by searching for the `global` keyword. M
 - `$campaignInfo`
 - `$cID`
 - `$clockObj`
-- `$dbprefix` or `$this->MySQL->get_tablePrefix()` - SQL table prefix, if used.
+- `$dbprefix` - SQL table prefix, if used
 - `$dispHTTP` - Equals `http` or `https`
 - `$donationPlugin`
 - `$filterBoardOptions`
