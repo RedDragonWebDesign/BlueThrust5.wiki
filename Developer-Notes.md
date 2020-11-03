@@ -5,7 +5,7 @@ If you are interesting in adding to or editing the BlueThrust5 code, here are so
 Our current minimum PHP version is PHP 7.0. Currently we are including the following 2 features, that are only supported by PHP 7.0, which is why I made the change.
 
 - Null Coalescing Operator `??`
-- Function Arguments
+- Variable Types In Function Parameters
 
 Everyone is encouraged to run these scripts on the newest version of PHP that their server supports. Each PHP version significantly increases speed. And also each version of PHP supports new and better code syntax, which makes it easier to code.
 
