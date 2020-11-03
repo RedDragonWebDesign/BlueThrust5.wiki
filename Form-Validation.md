@@ -4,7 +4,7 @@ The form class both builds the HTML, and does form validation.
 
 ## Example
 
-From `forum/search.php`
+https://github.com/RedDragonWebDesign/BlueThrust5/blob/62e111534d35fc6aeb3151fc00e3b5a605888968/src/forum/search.php#L145
 
 ````
 $formComponents = array(
