@@ -1,4 +1,18 @@
-## Tree
+## Assets Included In `<head>`
+
+- themes/btcs4.css.php
+    - _setup.php - Keep in mind every time _setup.php is loaded, it reads cookies and updates the session.
+    - themes/$THEME/css.php - has an array with values that get plugged into btcs4.css.php
+- themes/$THEME/jqueryui/jquery-ui-1.8.17.custom.css
+- js/jquery-1-6-4.min.js
+- js/jquery-ui-1.8.17.custom.min.js
+- themes/$THEME/style.css
+- js/main.js
+- js/imageslider.js - I think this is not a dependency. It was custom written.
+- themes/destiny/destiny.js
+- http://fonts.googleapis.com/css?family=PT+Sans:400,700
+
+## PHP Files Included In Typical `.php` Viewer File
 
 ````
 index.php
@@ -19,9 +33,6 @@ index.php
 |---themes/$THEME/_footer.php
     |---themes/sql-profiler.php
 ````
-
-## Files
-
 ### _setup.php
 ### _global_setup.php
 
@@ -54,17 +65,3 @@ index.php
 ### [PAGE LOGIC]
 ### [PAGE HTML]
 ### themes/$THEME/_footer.php
-
-## Assets Included In <head>
-
-- themes/btcs4.css.php
-    - _setup.php - Keep in mind every time _setup.php is loaded, it reads cookies and updates the session.
-    - themes/$THEME/css.php - has an array with values that get plugged into btcs4.css.php
-- themes/$THEME/jqueryui/jquery-ui-1.8.17.custom.css
-- js/jquery-1-6-4.min.js
-- js/jquery-ui-1.8.17.custom.min.js
-- themes/$THEME/style.css
-- js/main.js
-- js/imageslider.js - I think this is not a dependency. It was custom written.
-- themes/destiny/destiny.js
-- http://fonts.googleapis.com/css?family=PT+Sans:400,700
