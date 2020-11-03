@@ -1,0 +1,132 @@
+Latest list located in SQL table `console`
+
+- 1 - Add New Rank
+- 2 - Manage Ranks
+- 5 - Add Member
+- 6 - Promote Member
+- 7 - Demote Member
+- 8 - Set Member's Rank
+- 9 - Add New Medal
+- 10 - Manage Medals
+- 11 - Edit Profile
+- 12 - -separator-
+- 14 - Add Games Played
+- 15 - Manage Games Played
+- 17 - Add Custom Page
+- 18 - Manage Custom Pages
+- 19 - -separator-
+- 20 - Disable a Member
+- 21 - Delete Member
+- 22 - Add New Rank Category
+- 23 - Manage Rank Categories
+- 25 - Add Console Option
+- 31 - Manage Console Options
+- 32 - Add New Console Category
+- 33 - Manage Console Categories
+- 51 - -separator-
+- 52 - -separator-
+- 54 - -separator-
+- 55 - Add Download Category
+- 56 - Manage Download Categories
+- 60 - -separator-
+- 61 - Modify Current Theme
+- 62 - Website Settings
+- 63 - Add Profile Category
+- 64 - Manage Profile Categories
+- 65 - Add Profile Option
+- 66 - Manage Profile Options
+- 70 - -separator-
+- 71 - Create a Squad
+- 72 - View Your Squads
+- 73 - Apply to a Squad
+- 74 - View Squad Invitations
+- 75 - Create a Tournament
+- 76 - Manage Tournaments
+- 77 - Manage My Matches
+- 78 - Private Messages
+- 80 - Edit My Game Stats
+- 82 - Post News
+- 83 - Manage News
+- 84 - View Private News
+- 85 - Post Comment
+- 86 - Undisable Member
+- 87 - Award Medal
+- 88 - Revoke Medal
+- 89 - Change Password
+- 90 - -separator-
+- 91 - Reset Member Password
+- 92 - View Logs
+- 93 - Post in Shoutbox
+- 96 - Registration Options
+- 97 - Member Application
+- 98 - View Member Applications
+- 99 - Diplomacy: Add a Clan
+- 100 - Diplomacy: Manage Clans
+- 101 - View Diplomacy Requests
+- 102 - Manage Diplomacy Statuses
+- 103 - -seperator-
+- 104 - Add Diplomacy Status
+- 105 - Add Event
+- 106 - Manage My Events
+- 107 - View Event Invitations
+- 108 - Add Custom Form Page
+- 109 - Manage Custom Form Pages
+- 110 - View Custom Form Submissions
+- 111 - Modify News Ticker
+- 113 - Join a Tournament
+- 114 - Member's Only Pages
+- 118 - Add Forum Category
+- 119 - Manage Forum Categories
+- 120 - -seperator-
+- 121 - Add Board
+- 122 - Manage Boards
+- 123 - Post Topic
+- 124 - Manage Moderators
+- 125 - Manage Forum Posts
+- 126 - Change Username
+- 127 - Set Member's Recruiter
+- 128 - Set Member's Recruit Date
+- 129 - -seperator-
+- 134 - Clear Logs
+- 135 - -separator-
+- 136 - -seperator-
+- 137 - Add Menu Category
+- 138 - Add Menu Item
+- 139 - Manage Menu Categories
+- 140 - Manage Menu Items
+- 141 - Manage Home Page Images
+- 142 - Add Home Page Image
+- 143 - -seperator-
+- 144 - Post Forum Attachments
+- 145 - Add Download
+- 146 - Manage Downloads
+- 147 - -seperator-
+- 148 - Forum Settings
+- 150 - -seperator-
+- 165 - Plugin Manager
+- 171 - Set Promotion Power
+- 172 - -seperator-
+- 173 - Set Member Inactive Status
+- 174 - View Inactive Requests
+- 175 - Inactive Request
+- 176 - Cancel IA
+- 187 - -separator-
+- 188 - Add PM Folder
+- 189 - Manage PM Folders
+- 190 - HTML in News Posts
+- 191 - Manage Shoutbox Posts
+- 192 - Change Member Username
+- 193 - IP Banning
+- 194 - Create a Poll
+- 195 - Manage Polls
+- 196 - View Poll Results
+- 200 - Move Topic
+- 201 - Manage All Squads
+- 202 - Manage All Events
+- 203 - Add Social Media Icon
+- 204 - Manage Social Media Icons
+- 209 - Add World Clock
+- 210 - Manage World Clocks
+- 211 - World Clock Settings
+- 219 - E-mail Notification Settings
+- 220 - E-mail Private Messages
