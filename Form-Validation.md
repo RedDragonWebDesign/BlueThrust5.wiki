@@ -1,6 +1,6 @@
 Form validation is done using the custom written `Form` class.
 
-The form class both builds the array's HTML, and does form validation.
+The form class both builds the HTML, and does form validation.
 
 ## Example
 
@@ -129,7 +129,40 @@ if($_POST['submit'] && $formObj->validate()) {
 else {
 	$formObj->show();
 }
+````
 
 ## Component Types
 
-- 
+https://github.com/RedDragonWebDesign/BlueThrust5/blob/62e111534d35fc6aeb3151fc00e3b5a605888968/src/classes/form.php#L146
+
+- autocomplete
+- textarea
+- richtextbox
+- codeeditor
+- datepicker
+- timepicker
+- select
+- checkbox
+- radio
+- file
+- section
+- beforeafter
+- custom
+- colorpick
+
+## Validation Flags
+
+https://github.com/RedDragonWebDesign/BlueThrust5/blob/62e111534d35fc6aeb3151fc00e3b5a605888968/src/classes/form.php#L505
+
+- NOT_BLANK
+- NUMBER_ONLY
+- POSITIVE_NUMBER
+- RESTRICT_TO_OPTIONS
+- IS_SELECTABLE
+- IS_NOT_SELECTABLE
+- CHECK_LENGTH
+- EQUALS_VALUE
+- NOT_EQUALS_VALUE
+- GREATER_THAN
+- LESS_THAN
+- VALIDATE_ORDER
