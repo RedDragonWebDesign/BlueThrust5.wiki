@@ -1,5 +1,7 @@
 Latest list located in SQL table `console`
 
+Example: `http://localhost/members/console.php?cID=1` will load the "Add New Rank" page.
+
 - 1 - Add New Rank
 - 2 - Manage Ranks
 - 5 - Add Member
