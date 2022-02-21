@@ -2,7 +2,7 @@ Head on over to [BlueThrust5-Themes](https://github.com/RedDragonWebDesign/BlueT
 
 Drop custom themes into the `themes/` folder, then go to My Account -> Administrator Options -> Website Settings -> Theme to pick it. As you try to save it, it will ask you what to do about the menu items. We suggest picking "Use Default Theme Menus", else you may have some issues with menus floating in the wrong places.
 
-![image](https://user-images.githubusercontent.com/43397938/155026195-62b01762-035c-45d5-8733-85ccd0f22c5b.png)
+![image](https://user-images.githubusercontent.com/43397938/155026325-7eb4ea36-96ef-41f6-9582-0c9bd2197359.png)
 
 ## List of Themes
 
