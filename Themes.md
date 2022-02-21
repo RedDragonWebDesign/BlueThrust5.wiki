@@ -1,8 +1,10 @@
 Head on over to [BlueThrust5-Themes](https://github.com/RedDragonWebDesign/BlueThrust5-Themes) repository to download custom themes.
 
-Drop custom themes into the `themes/` folder, then go to My Account -> Administrator Options -> Website Settings -> Theme to pick it.
+Drop custom themes into the `themes/` folder, then go to My Account -> Administrator Options -> Website Settings -> Theme to pick it. As you try to save it, it will ask you what to do about the menu items. We suggest picking "Use Default Theme Menus", else you may have some issues with menus floating in the wrong places.
 
-## List
+![image](https://user-images.githubusercontent.com/43397938/155026195-62b01762-035c-45d5-8733-85ccd0f22c5b.png)
+
+## List of Themes
 
 - Alliance Battle
 - Army Green
